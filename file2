@@ -1,0 +1,15 @@
+#!/bin/bash
+
+echo "Enter the Day: "
+read Day
+
+case $Day in
+     1) echo "Working Day" ;;
+     2) echo "Working Day" ;;
+     3) echo "Working Day" ;;
+     4) echo "Working Day" ;;
+     5) echo "Working Day" ;;
+     6) echo "Holiday" ;;
+     7) echo "Holiday" ;;
+     *) echo "Invalid" ;;
+esac
